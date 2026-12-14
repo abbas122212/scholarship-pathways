@@ -2201,17 +2201,17 @@
    "country": "Denmark",
    "elig": "unc",
    "gets": "Visa only",
-   "cost": "Scholarship: full tuition waiver + living grant (2026 rate DKK 11,225/mo for 22 months); application deposit DKK 1,120",
+   "cost": "Scholarship: full tuition waiver + living grant (2026 rate DKK 11,225/mo for 22 months); application fee DKK 1,120 (non-refundable once submitted; covers up to 3 programmes in one round)",
    "time": "2 years",
    "d": "2027-01-15",
    "dt": "15 Jan 2027, 23:59 CET (non-EU/EEA)",
    "usmle": "neutral",
    "rank": 160,
-   "note": "Automatic scholarship consideration on admission; Health faculty awards tuition+living or tuition-only and programme allocations are decided annually — funding not guaranteed. Admission needs documented ≥5 ECTS qualitative + ≥5 ECTS quantitative methods and IELTS 6.5 (English B). ~40 seats; up to one-third may be reserved for non-EU/EEA. Without the scholarship, non-EU tuition applies — decline if unfunded. Verified 14 Dec 2026 on ku.dk.",
+   "note": "Automatic scholarship consideration on admission; Health faculty awards tuition+living or tuition-only and programme allocations are decided annually — funding not guaranteed. Admission needs documented ≥5 ECTS qualitative + ≥5 ECTS quantitative methods and IELTS 6.5 (English B). ~40 seats; up to one-third may be reserved for non-EU/EEA. The DKK 1,120 fee is not refunded even if rejected or awarded a waiver (ku.dk, checked 14 Dec 2026). Without the scholarship, non-EU tuition applies — decline if unfunded. Verified 14 Dec 2026 on ku.dk.",
    "src": "https://www.ku.dk/studies/masters/global-health",
    "v": "2026-12-14",
    "isNew": true,
-   "change": "Added 14 Dec 2026 — Europe appendix verification"
+   "change": "Added 14 Dec 2026 — Europe appendix verification; fee corrected to non-refundable application fee 14 Dec 2026"
   },
   {
    "id": "bocconi-phd-43",
@@ -2258,7 +2258,7 @@
    "country": "USA",
    "elig": "now",
    "gets": "Visa only",
-   "cost": "Faculty Merit Award toward tuition possible (competitive, fall entrants); otherwise self-funded; fee $90",
+   "cost": "Faculty Merit Award toward tuition possible (competitive, fall entrants); otherwise self-funded; application fee $90–$120 (USC pages conflict — confirm at application), waivers available",
    "time": "2 years",
    "d": "2027-05-01",
    "dt": "1 May 2027 (international, Fall entry)",
@@ -2268,7 +2268,7 @@
    "src": "https://mann.usc.edu/program/healthcare-decision-analysis/admissions/",
    "v": "2026-12-14",
    "isNew": true,
-   "change": "Added 14 Dec 2026 — deadline conflict resolved (1 May, not 15 Apr)"
+   "change": "Added 14 Dec 2026 — deadline conflict resolved (1 May, not 15 Apr); fee range clarified 14 Dec 2026"
   }
  ]
 }
