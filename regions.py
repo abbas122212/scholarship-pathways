@@ -19,7 +19,7 @@ REGIONAL_EXTRA = json.loads((ROOT / "data/regional.json").read_text())["paths"]
 USA_COUNTRIES = {"USA", "United States", "USA / BD", "Switzerland / USA"}
 EUROPE_COUNTRIES = {
     "Europe", "UK", "United Kingdom", "Poland", "Germany", "Italy", "Ireland", "Sweden", "Switzerland", "Austria",
-    "Belgium", "Netherlands", "Malta", "Hungary", "Türkiye", "France", "Czechia",
+    "Belgium", "Netherlands", "Malta", "Hungary", "Türkiye", "France", "Czechia", "Denmark",
     "Geneva / SEARO", "Switzerland / USA",
 }
 WORLD_COUNTRIES = {
