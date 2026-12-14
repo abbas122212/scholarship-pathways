@@ -2269,6 +2269,25 @@
    "v": "2026-12-14",
    "isNew": true,
    "change": "Added 14 Dec 2026 — deadline conflict resolved (1 May, not 15 Apr); fee range clarified 14 Dec 2026"
+  },
+  {
+   "id": "unical-nutrition",
+   "name": "University of Calabria (UnicalAdmission) — MSc Nutrition Science, English curriculum",
+   "cat": "fund",
+   "country": "Italy",
+   "elig": "now",
+   "gets": "Visa only",
+   "cost": "Fully funded: enrolment waived (€18.75 registration only), free accommodation + canteen, ~€3,600 pocket money; application fee €10",
+   "time": "2 years",
+   "d": "2027-03-30",
+   "dt": "2027/2028 call not yet published (checked 14 Dec 2026); 2026 pattern: call late Jan, deadline 30 Mar — watch from late Dec 2026",
+   "usmle": "neutral",
+   "rank": 200,
+   "note": "One Esse3 application covers admission + scholarship (9 places for Nutrition Science in 2026/27; Unical warns of thousands of applications). No IELTS — B2 assessed by remote interview. MBBS (LM-41) explicitly eligible. Bangladesh on the MUR poor-countries list 2026/27 (income proof via Italian Representation certificate; recheck for 2027/28). Year 2 needs ≥30 ECTS by 10 Aug + re-application; repayment if <20 ECTS by 30 Nov. CIMEA comparability accepted. Credential is nutrition-specialist (LM-61), not an MPH. Verified 14 Dec 2026 on the official UnicalAdmission call (Art. 9).",
+   "src": "https://www.unical.it/media/medias/2026/Bando_Unicaladmission_Lauree_Magistrali_aa_26-27_ING.pdf",
+   "v": "2026-12-14",
+   "isNew": true,
+   "change": "Added 14 Dec 2026 — Facebook lead verified on official call"
   }
  ]
 }
