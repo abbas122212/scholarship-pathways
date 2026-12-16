@@ -16,7 +16,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-BUILD_DATE = date(2026, 11, 3)  # fallback "today" for the no-JS render
+BUILD_DATE = date.today()  # "today" for countdowns, departures and the next-big-day framing; each rebuild refreshes it
 
 board = json.loads((ROOT / "data/board.json").read_text())
 extra = json.loads((ROOT / "data/extra.json").read_text())
